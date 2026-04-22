@@ -6,7 +6,7 @@
 ##############################################################
 
 #TODO: Fill up the contents below in order to reference your assignment 3 git contents
-AESD_ASSIGNMENTS_VERSION = 67eef7b9fb57bafe777fff5e797efcc72d8c4b1b
+AESD_ASSIGNMENTS_VERSION = 19bd649056c8356d0bb164baf2a0d4a90d55c898
 # Note: Be sure to reference the *ssh* repository URL here (not https) to work properly
 # with ssh keys and the automated build/test system.
 # Your site should start with git@github.com:
